@@ -1,0 +1,31 @@
+# The same car prepared for a wet track: softer, more downforce, more aids.
+
+[tyres]
+front = "heavy_rain"
+rear = "heavy_rain"
+
+[gearbox]
+ratios = [3.10, 2.25, 1.78, 1.45, 1.21, 1.03]
+final_drive = 3.85
+
+[suspension]
+ride_height = [66, 74]
+anti_roll_bar = [4, 3]
+damper_bump = [26, 24]
+damper_rebound = [36, 34]
+spring_frequency = [2.8, 2.7]
+camber = [2.0, 1.5]
+toe = [0.0, 0.25]
+
+[differential]
+diff_preload = [0, 8]
+diff_accel = [0, 20]
+diff_decel = [0, 15]
+
+[aero]
+downforce = [600, 900]
+
+[brakes]
+brake_bias = 1
+abs_level = 4
+tc_level = 5

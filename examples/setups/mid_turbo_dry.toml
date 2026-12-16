@@ -1,0 +1,36 @@
+# Example setup sheet for the invented mid-engine turbo car on a dry track.
+# Pairs are [front, rear].
+
+[tyres]
+front = "medium"
+rear = "medium"
+
+[gearbox]
+ratios = [3.10, 2.25, 1.78, 1.45, 1.21, 1.03]
+final_drive = 3.70
+
+[suspension]
+ride_height = [60, 68]
+anti_roll_bar = [6, 4]
+damper_bump = [32, 28]
+damper_rebound = [42, 38]
+spring_frequency = [3.4, 3.2]
+camber = [3.0, 2.2]
+toe = [0.0, 0.2]
+
+[differential]
+diff_preload = [0, 12]
+diff_accel = [0, 35]
+diff_decel = [0, 25]
+
+[aero]
+downforce = [420, 600]
+
+[engine]
+engine_output = 100
+power_limiter = 100
+
+[brakes]
+brake_bias = -1
+abs_level = 2
+tc_level = 3

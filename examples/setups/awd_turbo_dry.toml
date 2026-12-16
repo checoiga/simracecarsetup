@@ -1,0 +1,24 @@
+# Example setup sheet for the invented all-wheel-drive turbo saloon.
+
+[tyres]
+front = "soft"
+rear = "soft"
+
+[gearbox]
+ratios = [3.30, 2.30, 1.75, 1.40, 1.15, 0.98]
+final_drive = 4.10
+
+[suspension]
+ride_height = [80, 85]
+anti_roll_bar = [5, 6]
+spring_frequency = [2.6, 2.8]
+camber = [2.5, 1.8]
+
+[differential]
+diff_preload = [10, 15]
+diff_accel = [15, 30]
+diff_decel = [10, 20]
+torque_split_front = 35
+
+[aero]
+downforce = [150, 250]

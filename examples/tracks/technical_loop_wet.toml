@@ -1,0 +1,84 @@
+# Same invented technical circuit in the rain.
+
+[track]
+name = "technical loop, wet"
+width_m = 12.0
+surface = "wet"
+
+[[segment]]
+kind = "straight"
+length_m = 634.01
+
+[[segment]]
+kind = "arc"
+radius_m = 40
+angle_deg = 90
+direction = "left"
+
+[[segment]]
+kind = "straight"
+length_m = 120
+
+[[segment]]
+kind = "arc"
+radius_m = 120
+angle_deg = 30
+direction = "right"
+
+[[segment]]
+kind = "arc"
+radius_m = 120
+angle_deg = 30
+direction = "left"
+
+[[segment]]
+kind = "straight"
+length_m = 140
+
+[[segment]]
+kind = "arc"
+radius_m = 25
+angle_deg = 90
+direction = "left"
+
+[[segment]]
+kind = "straight"
+length_m = 200
+
+[[segment]]
+kind = "arc"
+radius_m = 55
+angle_deg = 25
+direction = "right"
+
+[[segment]]
+kind = "arc"
+radius_m = 55
+angle_deg = 25
+direction = "left"
+
+[[segment]]
+kind = "straight"
+length_m = 380
+
+[[segment]]
+kind = "arc"
+radius_m = 70
+angle_deg = 60
+direction = "left"
+
+[[segment]]
+kind = "arc"
+radius_m = 90
+angle_deg = 30
+direction = "left"
+
+[[segment]]
+kind = "straight"
+length_m = 357.31
+
+[[segment]]
+kind = "arc"
+radius_m = 18
+angle_deg = 90
+direction = "left"

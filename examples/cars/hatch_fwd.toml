@@ -1,0 +1,23 @@
+# Invented front-engine, front-wheel-drive hatchback, naturally aspirated.
+# All values invented for illustration.
+
+[car]
+name = "hatch fwd"
+layout = "front_engine_fwd"
+mass_kg = 1080
+weight_front_pct = 62
+wheelbase_m = 2.55
+track_front_m = 1.5
+track_rear_m = 1.48
+cg_height_m = 0.5
+torque_curve = [[1000, 140], [2500, 175], [4000, 195], [5500, 200], [6500, 190], [7500, 170]]
+idle_rpm = 1000
+redline_rpm = 7500
+drag_area_m2 = 0.68
+downforce_range = [[0, 150], [0, 200]]
+wheel_radius_m = 0.31
+
+[upgrades]
+intake_exhaust_stage = 1
+brake_pads = "sport"
+steering_lock_deg = 34

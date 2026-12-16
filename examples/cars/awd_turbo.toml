@@ -1,0 +1,25 @@
+# Invented all-wheel-drive turbo saloon with a small high-rpm turbo and antilag.
+# All values invented for illustration.
+
+[car]
+name = "awd turbo"
+layout = "all_wheel_drive"
+mass_kg = 1420
+weight_front_pct = 58
+wheelbase_m = 2.62
+track_front_m = 1.56
+track_rear_m = 1.56
+cg_height_m = 0.52
+torque_curve = [[1500, 220], [3000, 280], [4500, 300], [6000, 290], [7000, 260], [7500, 240]]
+idle_rpm = 1500
+redline_rpm = 7500
+drag_area_m2 = 0.78
+downforce_range = [[50, 300], [100, 400]]
+wheel_radius_m = 0.33
+
+[upgrades]
+turbo = "high_rpm"
+antilag = "strong"
+intercooler = true
+engine_tuning_stage = 1
+brake_pads = "sport"

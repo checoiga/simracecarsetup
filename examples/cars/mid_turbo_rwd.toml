@@ -1,0 +1,29 @@
+# Invented mid-engine, rear-wheel-drive race car with a turbocharged V6-like engine.
+# All values invented for illustration.
+
+[car]
+name = "mid turbo rwd"
+layout = "mid_engine_rwd"
+mass_kg = 1150
+weight_front_pct = 44
+wheelbase_m = 2.68
+track_front_m = 1.68
+track_rear_m = 1.64
+cg_height_m = 0.38
+torque_curve = [[1500, 300], [3000, 380], [4500, 420], [6000, 410], [7000, 380], [7600, 350]]
+idle_rpm = 1500
+redline_rpm = 7600
+drag_area_m2 = 0.8
+downforce_range = [[300, 700], [450, 950]]
+wheel_radius_m = 0.34
+
+[upgrades]
+turbo = "mid_rpm"
+antilag = "weak"
+intercooler = true
+weight_reduction_stage = 3
+flywheel = "racing"
+brake_discs = "carbon"
+brake_pads = "racing"
+body_rigidity = true
+steering_lock_deg = 30

@@ -1,0 +1,25 @@
+# Invented rear-engine, rear-wheel-drive sports car, flat-six-like curve.
+# All values invented for illustration.
+
+[car]
+name = "rear engine rwd"
+layout = "rear_engine_rwd"
+mass_kg = 1240
+weight_front_pct = 39
+wheelbase_m = 2.45
+track_front_m = 1.55
+track_rear_m = 1.58
+cg_height_m = 0.44
+torque_curve = [[1000, 260], [3000, 350], [5000, 400], [6800, 390], [8000, 360], [8800, 330]]
+idle_rpm = 1000
+redline_rpm = 8800
+drag_area_m2 = 0.7
+downforce_range = [[100, 350], [150, 500]]
+wheel_radius_m = 0.33
+
+[upgrades]
+intake_exhaust_stage = 1
+weight_reduction_stage = 1
+brake_discs = "slotted"
+brake_pads = "sport"
+rear_steer_level = 3

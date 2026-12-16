@@ -1,0 +1,26 @@
+# Invented front-engine, rear-wheel-drive GT car, naturally aspirated V8-like curve.
+# All values invented for illustration.
+
+[car]
+name = "gt front rwd"
+layout = "front_engine_rwd"
+mass_kg = 1310
+weight_front_pct = 52
+wheelbase_m = 2.7
+track_front_m = 1.62
+track_rear_m = 1.6
+cg_height_m = 0.45
+torque_curve = [[1000, 330], [3000, 450], [5000, 500], [6500, 480], [7800, 430], [8200, 400]]
+idle_rpm = 1000
+redline_rpm = 8200
+drag_area_m2 = 0.75
+downforce_range = [[200, 500], [300, 700]]
+wheel_radius_m = 0.34
+
+[upgrades]
+intake_exhaust_stage = 2
+weight_reduction_stage = 2
+flywheel = "light"
+brake_discs = "slotted"
+brake_pads = "racing"
+body_rigidity = true

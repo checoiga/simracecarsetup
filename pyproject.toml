@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simracecarsetup"
+version = "0.1.0"
+description = "Race car setup sheet, generic cars, upgrades and invented tracks; later a vehicle model, optimal racing line and setup optimizer"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Sergio Arturo Iga Buitrón" }]
+requires-python = ">=3.11"
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+simracecarsetup = "simracecarsetup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
